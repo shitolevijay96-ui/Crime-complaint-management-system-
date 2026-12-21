@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Complaint | Crime Complaint Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Crime Complaint System</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="citizen-login.html">Citizen Login</a></li>
+            <li><a href="admin-login.html">Admin Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="form-section">
+    <div class="form-container">
+        <h2>Register Your Complaint</h2>
+        <p>Enter the details below to submit your complaint.</p>
+
+        <form action="#" method="post">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" name="mobile"
+                   pattern="[0-9]{10}" maxlength="10"
+                   placeholder="Enter 10-digit mobile number" required>
+
+            <label for="crimeType">Crime Type</label>
+            <select id="crimeType" name="crimeType" required>
+                <option value="">Select Crime Type</option>
+                <option value="Theft">Theft</option>
+                <option value="Fraud">Fraud</option>
+                <option value="Cyber Crime">Cyber Crime</option>
+                <option value="Harassment">Harassment</option>
+                <option value="Missing Person">Missing Person</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="location">Incident Location</label>
+            <input type="text" id="location" name="location"
+                   placeholder="Enter incident location" required>
+
+            <label for="date">Incident Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="description">Complaint Description</label>
+            <textarea id="description" name="description"
+                      rows="6"
+                      placeholder="Describe the incident in detail..."
+                      required></textarea>
+
+            <button type="submit">Submit Complaint</button>
+
+        </form>
+
+        <p class="form-footer">
+            <a href="index.html">Back to Home</a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Crime Complaint Management System</p>
+</footer>
+
+</body>
+</html>
