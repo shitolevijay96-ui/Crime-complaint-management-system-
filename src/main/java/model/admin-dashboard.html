@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Crime Complaint Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Crime Complaint System</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="admin-login.html">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="form-section">
+    <div class="form-container" style="max-width: 1000px;">
+
+        <h2>Admin Dashboard</h2>
+        <p>Welcome to the Crime Complaint Management System.</p>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h3>Total Complaints</h3>
+                <p>120</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Complaints</h3>
+                <p>45</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Under Investigation</h3>
+                <p>35</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved Complaints</h3>
+                <p>40</p>
+            </div>
+        </div>
+
+        <h3>Complaint Records</h3>
+
+        <div style="overflow-x:auto;">
+            <table border="1" cellpadding="10" cellspacing="0"
+                   width="100%">
+                <thead>
+                    <tr>
+                        <th>Complaint ID</th>
+                        <th>Citizen Name</th>
+                        <th>Crime Type</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>CCMS001</td>
+                        <td>Rahul Sharma</td>
+                        <td>Theft</td>
+                        <td>Pune</td>
+                        <td>Pending</td>
+                    </tr>
+
+                    <tr>
+                        <td>CCMS002</td>
+                        <td>Amit Patil</td>
+                        <td>Cyber Crime</td>
+                        <td>Mumbai</td>
+                        <td>Under Investigation</td>
+                    </tr>
+
+                    <tr>
+                        <td>CCMS003</td>
+                        <td>Priya Deshmukh</td>
+                        <td>Fraud</td>
+                        <td>Nashik</td>
+                        <td>Resolved</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="form-footer">
+            <a href="index.html">Back to Home</a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Crime Complaint Management System</p>
+</footer>
+
+</body>
+</html>
