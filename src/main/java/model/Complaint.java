@@ -1,24 +1,71 @@
-import java.util.Scanner;
+import java.time.LocalDateTime;
 
-public class ReverseNumber {
+public class Complaint {
 
-    public static void main(String[] args) {
+    private int complaintId;
+    private String complainantName;
+    private String description;
+    private String location;
+    private String status;
+    private LocalDateTime createdAt;
 
-        Scanner sc = new Scanner(System.in);
+    public Complaint() {
+        this.status = "PENDING";
+        this.createdAt = LocalDateTime.now();
+    }
 
-        System.out.print("Enter a number: ");
-        int number = sc.nextInt();
+    public Complaint(int complaintId, String complainantName,
+                     String description, String location) {
 
-        int reverse = 0;
+        this.complaintId = complaintId;
+        this.complainantName = complainantName;
+        this.description = description;
+        this.location = location;
+        this.status = "PENDING";
+        this.createdAt = LocalDateTime.now();
+    }
 
-        while (number != 0) {
-            int digit = number % 10;
-            reverse = reverse * 10 + digit;
-            number = number / 10;
-        }
+    public int getComplaintId() {
+        return complaintId;
+    }
 
-        System.out.println("Reversed Number: " + reverse);
+    public void setComplaintId(int complaintId) {
+        this.complaintId = complaintId;
+    }
 
-        sc.close();
+    public String getComplainantName() {
+        return complainantName;
+    }
+
+    public void setComplainantName(String complainantName) {
+        this.complainantName = complainantName;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public String getLocation() {
+        return location;
+    }
+
+    public void setLocation(String location) {
+        this.location = location;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public LocalDateTime getCreatedAt() {
+        return createdAt;
     }
 }
